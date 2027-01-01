@@ -13,7 +13,7 @@ El català ocupa el lloc del text en castellà. No es toca cap fitxer original d
 - **Kingdom Come: Deliverance II** per a PC. El mod s'ha fet amb el text de la **versió 1.5**.
 - Has de tenir el joc. Aquest repositori no en conté cap fitxer original.
 
-Només s'ha provat amb la versió de GOG, i de manera molt limitada: una prova pilot amb el menú principal i l'inici del joc. La resta del text només ha passat comprovacions automàtiques.
+El mod complet s'ha provat al joc amb la versió de GOG i funciona. Amb les versions de Steam i Epic no s'ha provat, però la instal·lació hauria de ser la mateixa.
 
 ## Instal·lació
 
