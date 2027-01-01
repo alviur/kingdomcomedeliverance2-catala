@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kingdom Come: Deliverance II en català · revisió col·lectiva</title>
+<meta name="description" content="Traducció automàtica de Kingdom Come: Deliverance II al català, oberta a la revisió de tothom. Cerca una frase del joc i proposa'n la correcció.">
+<style>
+  :root {
+    --paper: #f4efe4; --card: #fbf8f1; --ink: #1d1a16; --muted: #6b6257;
+    --rule: #d8cdb8; --red: #8c1c13; --red-dark: #6d130c; --gold: #a9812c; --ok: #2f6b3c;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+         font: 17px/1.55 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+  a { color: var(--red); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header { border-bottom: 3px double var(--gold); padding: 44px 0 26px; }
+  h1 { font-size: 2.3rem; line-height: 1.1; margin: 0 0 6px; letter-spacing: -.01em; }
+  h1 em { font-style: normal; color: var(--red); }
+  .lead { font-size: 1.12rem; color: var(--muted); margin: 0; max-width: 40em; }
+  h2 { font-size: 1.35rem; margin: 40px 0 10px; }
+  .notice { background: #fff7dc; border-left: 4px solid var(--gold); padding: 12px 16px; margin: 26px 0 0; font-size: .97rem; }
+  .ui, button, input, textarea, select, .tag, .meta { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .progress { margin: 26px 0 0; }
+  .bar { height: 14px; background: #e6dcc7; border-radius: 7px; overflow: hidden; display: flex; }
+  .bar span { display: block; height: 100%; }
+  .bar .fixed { background: var(--red); } .bar .okb { background: var(--ok); }
+  .progress p { margin: 8px 0 0; font-size: .92rem; color: var(--muted); }
+  .search { display: flex; gap: 8px; margin-top: 12px; }
+  .search input { flex: 1; font-size: 1.05rem; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 6px; background: #fff; color: var(--ink); min-width: 0; }
+  .search input:focus, textarea:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+  button { font-size: .95rem; padding: 10px 16px; border-radius: 6px; border: 1px solid var(--red); background: var(--red); color: #fff; cursor: pointer; }
+  button:hover { background: var(--red-dark); }
+  button.ghost { background: transparent; color: var(--red); }
+  button.ghost:hover { background: #f1e3d6; }
+  button.small { padding: 6px 11px; font-size: .86rem; }
+  button:disabled { opacity: .5; cursor: default; }
+  .filters { margin-top: 10px; font-size: .9rem; color: var(--muted); display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+  .filters label { cursor: pointer; }
+  #status { margin: 14px 0 0; font-size: .92rem; color: var(--muted); min-height: 1.4em; }
+  .card { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 14px 16px; margin-top: 12px; }
+  .card .text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .card .text .mk { color: #9a8f80; font-family: ui-monospace, Consolas, monospace; font-size: .82em; }
+  .card .text mark { background: #f6dd8f; color: inherit; padding: 0 1px; }
+  .meta { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; font-size: .82rem; color: var(--muted); }
+  .tag { border: 1px solid var(--rule); border-radius: 20px; padding: 1px 9px; font-size: .78rem; }
+  .tag.okt { border-color: var(--ok); color: var(--ok); } .tag.fixt { border-color: var(--red); color: var(--red); }
+  .meta .sp { flex: 1; }
+  .ctx { margin: 10px 0 0; padding: 8px 12px; border-left: 3px solid var(--rule); font-size: .93rem; color: #4b443b; }
+  .ctx p { margin: 3px 0; } .ctx p.cur { color: var(--ink); font-weight: 600; }
+  .fix { margin-top: 12px; }
+  .fix label { display: block; font-size: .86rem; color: var(--muted); margin: 8px 0 3px; font-family: system-ui, sans-serif; }
+  textarea, .fix input[type=text] { width: 100%; font-size: .98rem; padding: 9px 11px; border: 1px solid var(--rule); border-radius: 6px; background: #fff; color: var(--ink); }
+  textarea { min-height: 78px; resize: vertical; }
+  .fix .row { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; align-items: center; }
+  .hint { font-size: .84rem; color: var(--muted); font-family: system-ui, sans-serif; }
+  .choice { display: flex; gap: 14px; margin-top: 10px; font-size: .9rem; font-family: system-ui, sans-serif; flex-wrap: wrap; }
+  ol.steps { padding-left: 1.2em; } ol.steps li { margin: 5px 0; }
+  code { background: #ebe3d2; padding: 1px 5px; border-radius: 3px; font-size: .88em; }
+  footer { border-top: 1px solid var(--rule); margin-top: 56px; padding: 22px 0 50px; font-size: .88rem; color: var(--muted); }
+  @media (max-width: 560px) { h1 { font-size: 1.75rem; } .search { flex-direction: column; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Kingdom Come: Deliverance II <em>en català</em></h1>
+  <p class="lead">Una traducció feta per una màquina, que millora amb la gent que hi juga. Si veus una frase estranya al joc, cerca-la aquí i digues com hauria de ser.</p>
+
+  <div class="notice">
+    <strong>Això és un esborrany, no una traducció acabada.</strong> El text l'ha traduït automàticament del castellà la IA Claude, d'Anthropic, i ningú l'ha revisat sencer. Hi ha errors. L'objectiu d'aquesta pàgina és trobar-los i corregir-los entre tots.
+  </div>
+
+  <div class="progress" aria-live="polite">
+    <div class="bar" role="img" aria-label="Progrés de la revisió"><span class="fixed" id="barFixed"></span><span class="okb" id="barOk"></span></div>
+    <p id="progressText">Carregant el progrés de la revisió…</p>
+  </div>
+</header>
+
+<main>
+  <h2 id="cerca">Cerca una frase del joc</h2>
+  <p>Escriu unes quantes paraules tal com surten al joc, en català. No cal posar-hi accents ni majúscules.</p>
+  <div class="search">
+    <input id="q" type="search" placeholder="per exemple: en nom del Senyor" autocomplete="off" aria-label="Text que has vist al joc">
+    <button id="go" type="button">Cerca</button>
+  </div>
+  <div class="filters ui">
+    <label><input type="radio" name="kind" value="all" checked> Tot</label>
+    <label><input type="radio" name="kind" value="d"> Diàlegs i tutorials</label>
+    <label><input type="radio" name="kind" value="i"> Interfície, objectes i llibres</label>
+  </div>
+  <p id="status" class="ui" aria-live="polite"></p>
+  <div id="results"></div>
+
+  <h2 id="revisa">No has trobat cap error? Revisa'n unes quantes a l'atzar</h2>
+  <p>Et mostrem deu frases del joc. Digues quines són correctes i quines no. Cada frase que algú confirma compta per al progrés de dalt.</p>
+  <p><button id="batchBtn" type="button" class="ghost">Mostra'm 10 frases</button></p>
+  <div id="batch"></div>
+
+  <h2 id="com">Com funciona</h2>
+  <ol class="steps">
+    <li>Trobes la frase i escrius com hauria de dir.</li>
+    <li>El botó obre una <em>issue</em> a GitHub amb les dades ja omplertes; només has de prémer <strong>Submit new issue</strong>. Cal un compte de GitHub, que és gratuït.</li>
+    <li>Quan s'accepta la correcció, s'aplica al text del mod i la frase queda marcada com a corregida.</li>
+  </ol>
+  <p>Si un error es repeteix a tot el joc (un nom mal traduït, per exemple), digues-ho a la nota: es pot corregir de cop a totes les frases.</p>
+
+  <h2 id="instal">Vols jugar-hi?</h2>
+  <p>El mod és per a <strong>Kingdom Come: Deliverance II</strong> de PC (versió 1.5) i substitueix el text en castellà. Les instruccions d'instal·lació, el fitxer del mod i el glossari són al repositori:</p>
+  <p><a href="https://github.com/alviur/kingdomcomedeliverance2-catala">github.com/alviur/kingdomcomedeliverance2-catala</a> ·
+     <a href="https://github.com/alviur/kingdomcomedeliverance2-catala/blob/main/docs/GLOSSARY.md">glossari de termes</a> ·
+     <a href="https://github.com/alviur/kingdomcomedeliverance2-catala/issues">correccions obertes</a></p>
+</main>
+
+<footer>
+  Projecte d'aficionats, sense ànim de lucre i sense cap relació amb Warhorse Studios ni Deep Silver. <em>Kingdom Come: Deliverance</em> i el text original del joc són dels seus propietaris. Aquesta pàgina només mostra la traducció al català.
+</footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var REPO = "https://github.com/alviur/kingdomcomedeliverance2-catala";
+  var rows = null, norm = null, loading = null, okSet = new Set(), fixSet = new Set(), total = 0;
+  var $ = function (id) { return document.getElementById(id); };
+  var MARK = /(<[^>]*>|\$[A-Za-z_0-9~]+;?|[{}|]|&[a-z]+;|\\n|%[sd])/;
+
+  function fmt(n) { return n.toLocaleString("ca-ES"); }
+  function fold(s) {
+    return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/·/g, "").replace(/[’`´]/g, "'");
+  }
+  function plain(s) { return s.replace(/<[^>]*>|\\n|&nbsp;/g, " ").replace(/\s+/g, " ").trim(); }
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function showProgress() {
+    var ok = okSet.size, fx = fixSet.size, done = ok + fx;
+    $("barFixed").style.width = (total ? 100 * fx / total : 0) + "%";
+    $("barOk").style.width = (total ? 100 * ok / total : 0) + "%";
+    $("progressText").textContent = total
+      ? fmt(done) + " de " + fmt(total) + " frases revisades per una persona (" +
+        fmt(ok) + " confirmades, " + fmt(fx) + " corregides). La resta és traducció automàtica sense revisar."
+      : "No s'ha pogut carregar el progrés.";
+  }
+
+  function load() {
+    if (loading) return loading;
+    $("status").textContent = "Carregant el text del joc…";
+    loading = fetch("data/meta.json").then(function (r) { return r.json(); }).then(function (meta) {
+      var done = 0;
+      return Promise.all(meta.parts.map(function (p) {
+        return fetch("data/" + p).then(function (r) { return r.json(); }).then(function (part) {
+          done++;
+          $("status").textContent = "Carregant el text del joc… " + Math.round(100 * done / meta.parts.length) + "%";
+          return part;
+        });
+      }));
+    }).then(function (parts) {
+      rows = [].concat.apply([], parts);
+      norm = new Array(rows.length);
+      $("status").textContent = "";
+      return rows;
+    }).catch(function () {
+      loading = null;
+      $("status").textContent = "No s'ha pogut carregar el text. Torna-ho a provar d'aquí a una estona.";
+      throw new Error("load failed");
+    });
+    return loading;
+  }
+  function normAt(i) { return norm[i] || (norm[i] = fold(plain(rows[i][1]))); }
+
+  function renderText(target, text, needle) {
+    text.split(MARK).forEach(function (piece, k) {
+      if (!piece) return;
+      if (k % 2) { target.appendChild(el("span", "mk", piece)); return; }
+      if (!needle) { target.appendChild(document.createTextNode(piece)); return; }
+      // highlight: map positions in the folded string back to the original (fold keeps length except removed marks)
+      var f = "", map = [];
+      for (var i = 0; i < piece.length; i++) {
+        var c = fold(piece[i]);
+        for (var j = 0; j < c.length; j++) { f += c[j]; map.push(i); }
+      }
+      var pos = 0, at;
+      while ((at = f.indexOf(needle, pos)) !== -1) {
+        var a = map[at], b = map[at + needle.length - 1] + 1;
+        var from = pos === 0 ? 0 : map[pos - 1] + 1;
+        if (a > from) target.appendChild(document.createTextNode(piece.slice(from, a)));
+        target.appendChild(el("mark", null, piece.slice(a, b)));
+        pos = at + needle.length;
+      }
+      var rest = pos === 0 ? 0 : map[pos - 1] + 1;
+      if (rest < piece.length) target.appendChild(document.createTextNode(piece.slice(rest)));
+    });
+  }
+
+  function issueUrl(title, body) {
+    return REPO + "/issues/new?title=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
+  }
+  function clip(s, n) { return s.length > n ? s.slice(0, n - 1) + "…" : s; }
+
+  function statusTag(id) {
+    if (fixSet.has(id)) return el("span", "tag fixt", "corregida");
+    if (okSet.has(id)) return el("span", "tag okt", "confirmada");
+    return el("span", "tag", "sense revisar");
+  }
+
+  function card(i, needle) {
+    var r = rows[i], id = r[0], text = r[1];
+    var c = el("div", "card");
+    var p = el("p", "text"); renderText(p, text, needle); c.appendChild(p);
+    var meta = el("div", "meta");
+    meta.appendChild(el("span", "tag", r[2] ? "interfície" : "diàleg o tutorial"));
+    meta.appendChild(statusTag(id));
+    meta.appendChild(el("span", null, "clau: " + id));
+    meta.appendChild(el("span", "sp"));
+    var bCtx = el("button", "ghost small", "Context"); bCtx.type = "button";
+    var bFix = el("button", "small", "Proposa una correcció"); bFix.type = "button";
+    meta.appendChild(bCtx); meta.appendChild(bFix); c.appendChild(meta);
+
+    var ctx = null, fix = null;
+    bCtx.addEventListener("click", function () {
+      if (ctx) { ctx.remove(); ctx = null; return; }
+      ctx = el("div", "ctx");
+      for (var k = Math.max(0, i - 3); k <= Math.min(rows.length - 1, i + 3); k++) {
+        ctx.appendChild(el("p", k === i ? "cur" : null, plain(rows[k][1]) || "—"));
+      }
+      ctx.appendChild(el("p", "hint", "Frases veïnes segons l'ordre intern del joc. Sovint són de la mateixa escena o personatge, però no sempre de la mateixa conversa."));
+      c.insertBefore(ctx, fix);
+    });
+    bFix.addEventListener("click", function () {
+      if (fix) { fix.remove(); fix = null; return; }
+      fix = el("div", "fix");
+      var l1 = el("label", null, "Com hauria de dir"); var ta = document.createElement("textarea"); ta.value = text;
+      var l2 = el("label", null, "Nota (opcional): per què, on l'has vist, si es repeteix…");
+      var note = document.createElement("input"); note.type = "text";
+      fix.appendChild(l1); fix.appendChild(ta); fix.appendChild(l2); fix.appendChild(note);
+      if (MARK.test(text)) fix.appendChild(el("p", "hint", "Deixa tal com estan les marques en gris (<br/>, <accent>, $nom;, {...}, \\n…): el joc les necessita."));
+      var row = el("div", "row"); var send = el("button", null, "Obre la issue a GitHub"); send.type = "button";
+      var msg = el("span", "hint", ""); row.appendChild(send); row.appendChild(msg); fix.appendChild(row);
+      send.addEventListener("click", function () {
+        var v = ta.value.trim();
+        if (!v || v === text.trim()) { msg.textContent = "Canvia el text abans d'enviar-lo."; return; }
+        var body = "**Clau:** `" + id + "`" + "\n\n**Ara diu:**\n```\n" + text + "\n```\n\n**Hauria de dir:**\n```\n" + v + "\n```\n" +
+                   (note.value.trim() ? "\n**Nota:** " + note.value.trim() + "\n" : "") +
+                   "\n_Enviat des de la pàgina de revisió._";
+        window.open(issueUrl("Correcció " + id + ": " + clip(plain(text), 60), body), "_blank", "noopener");
+        msg.textContent = "S'ha obert GitHub en una pestanya nova. Prem «Submit new issue» per enviar-la.";
+      });
+      c.appendChild(fix); ta.focus();
+    });
+    return c;
+  }
+
+  function search() {
+    var q = fold($("q").value.trim());
+    var box = $("results"); box.textContent = "";
+    if (q.length < 3) { $("status").textContent = "Escriu almenys 3 lletres."; return; }
+    load().then(function () {
+      var kind = document.querySelector('input[name=kind]:checked').value, hits = [], n = 0;
+      for (var i = 0; i < rows.length; i++) {
+        if (kind === "d" && rows[i][2]) continue;
+        if (kind === "i" && !rows[i][2]) continue;
+        if (normAt(i).indexOf(q) !== -1) { n++; if (hits.length < 40) hits.push(i); }
+      }
+      $("status").textContent = n === 0
+        ? "Cap frase amb aquest text. Prova amb menys paraules, o amb un altre tros de la frase."
+        : (n === 1 ? "1 frase trobada." : fmt(n) + " frases trobades" + (n > hits.length ? "; en mostrem " + hits.length + ". Afegeix-hi paraules per afinar." : "."));
+      hits.forEach(function (i) { box.appendChild(card(i, q)); });
+    }).catch(function () {});
+  }
+
+  function batch() {
+    var box = $("batch"); box.textContent = "";
+    load().then(function () {
+      var picks = [], seen = new Set(), guard = 0;
+      while (picks.length < 10 && guard++ < 5000) {
+        var i = Math.floor(Math.random() * rows.length), r = rows[i];
+        if (seen.has(i) || okSet.has(r[0]) || fixSet.has(r[0])) continue;
+        if (plain(r[1]).length < 20) continue;
+        seen.add(i); picks.push(i);
+      }
+      var state = picks.map(function () { return { v: "", t: "" }; });
+      picks.forEach(function (i, k) {
+        var r = rows[i], c = el("div", "card");
+        var p = el("p", "text"); renderText(p, r[1], null); c.appendChild(p);
+        var ch = el("div", "choice"), name = "b" + k + "_" + Date.now();
+        [["ok", "És correcta"], ["fix", "Cal corregir-la"], ["", "No ho sé"]].forEach(function (o) {
+          var l = document.createElement("label"), inp = document.createElement("input");
+          inp.type = "radio"; inp.name = name; inp.value = o[0]; if (o[0] === "") inp.checked = true;
+          l.appendChild(inp); l.appendChild(document.createTextNode(" " + o[1])); ch.appendChild(l);
+          inp.addEventListener("change", function () {
+            state[k].v = o[0]; ta.style.display = o[0] === "fix" ? "block" : "none";
+            if (o[0] === "fix" && !ta.value) ta.value = r[1];
+          });
+        });
+        c.appendChild(ch);
+        var ta = document.createElement("textarea"); ta.style.display = "none"; ta.style.marginTop = "10px";
+        ta.setAttribute("aria-label", "Com hauria de dir");
+        ta.addEventListener("input", function () { state[k].t = ta.value; });
+        c.appendChild(ta);
+        var meta = el("div", "meta"); meta.appendChild(el("span", "tag", r[2] ? "interfície" : "diàleg o tutorial")); meta.appendChild(el("span", null, "clau: " + r[0]));
+        c.appendChild(meta); box.appendChild(c);
+      });
+      var row = el("div", "fix"), inner = el("div", "row"), send = el("button", null, "Envia la revisió a GitHub"); send.type = "button";
+      var again = el("button", "ghost", "Unes altres 10"); again.type = "button"; var msg = el("span", "hint", "");
+      inner.appendChild(send); inner.appendChild(again); inner.appendChild(msg); row.appendChild(inner); box.appendChild(row);
+      again.addEventListener("click", batch);
+      send.addEventListener("click", function () {
+        var ok = [], fx = [];
+        picks.forEach(function (i, k) {
+          var id = rows[i][0], s = state[k];
+          if (s.v === "ok") ok.push(id);
+          if (s.v === "fix") fx.push({ id: id, was: rows[i][1], now: (s.t || "").trim() });
+        });
+        if (!ok.length && !fx.length) { msg.textContent = "Marca almenys una frase com a correcta o per corregir."; return; }
+        var body = "";
+        if (ok.length) body += "**Correctes:** " + ok.map(function (k) { return "`" + k + "`"; }).join(", ") + "\n\n";
+        fx.forEach(function (f) {
+          body += "**Clau:** `" + f.id + "`\nAra diu:\n```\n" + clip(f.was, 500) + "\n```\nHauria de dir:\n```\n" +
+                  (f.now && f.now !== f.was.trim() ? clip(f.now, 500) : "(sense proposta)") + "\n```\n\n";
+        });
+        body += "_Enviat des de la pàgina de revisió._";
+        window.open(issueUrl("Revisió de " + (ok.length + fx.length) + " frases", clip(body, 6000)), "_blank", "noopener");
+        msg.textContent = "S'ha obert GitHub en una pestanya nova. Prem «Submit new issue» per enviar-la.";
+      });
+    }).catch(function () {});
+  }
+
+  $("go").addEventListener("click", search);
+  $("q").addEventListener("keydown", function (e) { if (e.key === "Enter") search(); });
+  $("batchBtn").addEventListener("click", batch);
+
+  Promise.all([
+    fetch("data/meta.json").then(function (r) { return r.json(); }),
+    fetch("data/reviewed.json").then(function (r) { return r.json(); }).catch(function () { return { ok: [], fixed: [] }; })
+  ]).then(function (res) {
+    total = res[0].total; okSet = new Set(res[1].ok || []); fixSet = new Set(res[1].fixed || []);
+    showProgress();
+  }).catch(showProgress);
+})();
+</script>
+</body>
+</html>

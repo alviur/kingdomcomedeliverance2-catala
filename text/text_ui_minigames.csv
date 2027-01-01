@@ -1,0 +1,124 @@
+ui_nh_add_alchemy|Taller d'alquímia
+ui_nh_add_archery_range|Camp de tir amb arc
+ui_nh_add_armorsmith|Eines d'armer
+ui_nh_add_brewery|Destil·leria
+ui_nh_add_dryfood|Assecador
+ui_nh_add_gamblers|Partides de daus
+ui_nh_add_garden|Jardí botànic
+ui_nh_add_saddles|Equip de seller
+ui_nh_add_smokehouse|Fumador
+ui_nh_add_weaponsmith|Eines d'espaser
+ui_nh_eff_pro_apiary_baker|Mel per al forner
+ui_nh_eff_pro_apiary_pub|Mel per a la taverna
+ui_nh_eff_pro_baker_pub|Pastissos per a la taverna
+ui_nh_eff_pro_blacksmith_garrison|Armes per a la guarnició
+ui_nh_eff_pro_blacksmith_stables|Ferradures per als estables
+ui_nh_eff_pro_butcher_pub|Carn per a la taverna
+ui_nh_eff_pro_garrison_pub|Clients de la taverna
+ui_nh_eff_pro_stables_merchant|Cavalls per al comerciant
+ui_nh_eff_rec_adam|Hostaler Adam
+ui_nh_eff_rec_alchemy|Taller d'alquímia
+ui_nh_eff_rec_apiary_baker|Pastissos de mel
+ui_nh_eff_rec_apiary_pub|Hidromel
+ui_nh_eff_rec_archeryRange|Tir amb arc
+ui_nh_eff_rec_armorsmith|Equip de l'armer
+ui_nh_eff_rec_baker_bigBread|Estómacs plens
+ui_nh_eff_rec_baker_blackBread|Pa de sègol
+ui_nh_eff_rec_baker_pub|Pastissos excel·lents
+ui_nh_eff_rec_baker_scale|Balança municipal
+ui_nh_eff_rec_blacksmith_garrison|Armes de la forja
+ui_nh_eff_rec_blacksmith_stables|Ferradures de la forja
+ui_nh_eff_rec_bread_hungry|Llogaret afamat
+ui_nh_eff_rec_brewery|Destil·leria
+ui_nh_eff_rec_butcher_pub|Banquet de carn
+ui_nh_eff_rec_coal|Carbó
+ui_nh_eff_rec_coal_ginger|Carbó dels amics d'en Panotxa
+ui_nh_eff_rec_dryfood|Assecador
+ui_nh_eff_rec_excrement_anywhere|Rierol pudent
+ui_nh_eff_rec_excrement_compromise|Rierol força net
+ui_nh_eff_rec_excrement_far|Rierol net
+ui_nh_eff_rec_export_wood|Vendre fusta
+ui_nh_eff_rec_friends_fricekProductive|En Fritz està tranquil
+ui_nh_eff_rec_friends_matusProductive|En Matthew treballa una mica
+ui_nh_eff_rec_gamblers|Partides de daus
+ui_nh_eff_rec_garden|Jardí botànic.
+ui_nh_eff_rec_garrison_pub|Soldats assedegats
+ui_nh_eff_rec_grain_auschitz|Gra d'Úžice
+ui_nh_eff_rec_grain_confiscate|Jornalers descontents
+ui_nh_eff_rec_grain_samopesh|Gra de Samopše
+ui_nh_eff_rec_grain_sasau|Gra de Sázava
+ui_nh_eff_rec_krkovicka|Carnisser Kochwurst
+ui_nh_eff_rec_krojchanzl|Comerciant Kornelius
+ui_nh_eff_rec_kunes|Llenyataire Kunesh
+ui_nh_eff_rec_malina|Llenyataire Maduixot
+ui_nh_eff_rec_malina_banish|En Maduixot és lliure
+ui_nh_eff_rec_malina_payoff|Dot pagat
+ui_nh_eff_rec_marek|Palafrener Mark
+ui_nh_eff_rec_meat_ledecko|Bestiar de Ledečko
+ui_nh_eff_rec_meat_rataje|Bestiar de Rataje
+ui_nh_eff_rec_meat_sazava|Bestiar de Sázava
+ui_nh_eff_rec_mirka|Mossa de taverna Mirka
+ui_nh_eff_rec_ota|Armer Ota
+ui_nh_eff_rec_oxen|Bèsties de càrrega
+ui_nh_eff_rec_petr|Forner Silvester
+ui_nh_eff_rec_poachers_confiscate|Prohibició de la caça furtiva
+ui_nh_eff_rec_poachers_denounce|Càstigs durs
+ui_nh_eff_rec_poachers_keep|Paradís de furtius
+ui_nh_eff_rec_prachos_banishWife|Harridan desaparegut
+ui_nh_eff_rec_prachos_punishHusband|En Malis ha d'estar sobri
+ui_nh_eff_rec_reinf_lumberjacks|Soldats llenyataires
+ui_nh_eff_rec_reinf_none|Sense sentinelles
+ui_nh_eff_rec_reinf_varlets|Soldats jornalers
+ui_nh_eff_rec_saddles|Equip del seller
+ui_nh_eff_rec_salary_high|Localitzador ben pagat
+ui_nh_eff_rec_salary_low|Localitzador mal pagat
+ui_nh_eff_rec_salary_medium|Salari del localitzador
+ui_nh_eff_rec_smokehouse|Fumador
+ui_nh_eff_rec_spejlik|Carnisser Brisket
+ui_nh_eff_rec_stables_merchant|Cavalls de tir
+ui_nh_eff_rec_stone_talmberk|Pedra de Talmberk
+ui_nh_eff_rec_vasek|Palafrener Vashek
+ui_nh_eff_rec_weaponsmith|Equip de l'espaser
+ui_nh_eff_rec_witch_banish|Fe infrangible
+ui_nh_eff_rec_witch_protect|Herbolària del llogaret
+ui_nh_eff_rec_wood_banish|Llenyataires desapareguts
+ui_nh_eff_rec_zach|Armer Zach
+ui_nh_eff_rec_zvest|Espaser Fink
+ui_nh_objective_church|Reparacions de l'església
+ui_nh_objective_income|Ingressos del llogaret
+ui_nh_objective_people|Capacitat del llogaret
+ui_nh_res_coal|Carbó
+ui_nh_res_grain|Gra
+ui_nh_res_meat|Bestiar
+ui_nh_res_stone|Pedra
+ui_nh_structure_desc_apiary1|Els ruscos demanen poca feina i donen molt de profit. La mel del bosc és saludable, saborosa i serveix per amanir una pila de plats.
+ui_nh_structure_desc_baker1|El pa és l'aliment bàsic de la gent corrent, però el forner també cou altres productes que permeten fer una dieta variada.
+ui_nh_structure_desc_blacksmith1|Un assentament com cal ha de tenir un ferrer que fabriqui eines, claus, ferradures i, en temps de necessitat, estris per a guerrers. Amb l'equip necessari, pot fer d'espaser o d'armer.
+ui_nh_structure_desc_bridge1|Un pont de pedra que resisteix el tragí de vianants i carros de mercaderies que entren i surten, i d'una qualitat que, a més, està a l'altura del llogaret.
+ui_nh_structure_desc_butcher1|Sacrificar el bestiar i proporcionar carn al llogaret és feina del carnisser, que naturalment només treballa amb animals domesticats, ja que caçar als boscos dels nobles és un delicte molt greu.
+ui_nh_structure_desc_camp1|Un campament per a jornalers de tota mena de tasques. Molts són refugiats de Skalice, però també hi ha gent que va sentir parlar de Přibyslavice per casualitat i va venir a buscar fortuna.
+ui_nh_structure_desc_church1|Les reparacions bàsiques de l'església han de començar per arreglar la teulada per protegir l'edifici de la pluja i impedir que es deteriori encara més.
+ui_nh_structure_desc_church2|La bonica església restaurada és l'orgull de tot l'assentament.
+ui_nh_structure_desc_garrison1|En temps de pau, la casa del guàrdia acull les forces de la llei i l'ordre. En temps de guerra, serveix també d'armeria local i de caserna per a l'exèrcit. Com és lògic, té una arena de combat perquè els homes s'hi ensinistrin.
+ui_nh_structure_desc_lumberjacks1|Els llenyataires talen i treballen els arbres dels boscos dels voltants per garantir un subministrament estable de fusta per a la construcció de nous edificis, reparacions i fortificacions bàsiques.
+ui_nh_structure_desc_merchant1|El comerç és una part essencial de la vida de les ciutats i els llogarets, ja que permet adquirir les mercaderies de què no es disposa, a més de vendre els productes que fan els nostres mercaders.
+ui_nh_structure_desc_pub1|A la taverna sempre hi ha moviment. Al capdavall, què hi ha de millor després d'un dia dur de feina que prendre's un respir amb els amics davant d'una bona gerra de cervesa?
+ui_nh_structure_desc_stables1|Molt pocs privilegiats es poden permetre tenir estables. Els palafreners són els encarregats de mantenir-los, i tenir cura de les muntures dels seus senyors és una gran responsabilitat, per la qual mereixen un gran reconeixement.
+ui_nh_structure_desc_townHall1|La tenda farà de casa de la vila al principi. Almenys tindràs un lloc on descansar abans de construir una residència de batlle com cal.
+ui_nh_structure_desc_townHall2|Tot llogaret que es preï té una casa de la vila, la seu de la llei i l'ordre representats en el batlle.
+ui_nh_structure_desc_townHall3|La casa de la vila ampliada és molt més gran que l'original i permet ampliar-la encara més per edificar-hi una residència confortable per al batlle.
+ui_nh_structure_name_apiary1|Ruscos
+ui_nh_structure_name_baker1|Forn de pa
+ui_nh_structure_name_bridge1|Pont i camí
+ui_nh_structure_name_butcher1|Carnisseria
+ui_nh_structure_name_camp1|Campament de jornalers
+ui_nh_structure_name_church1|\nReparacions bàsiques de l'església
+ui_nh_structure_name_church2|Església
+ui_nh_structure_name_garrison1|Casa del guàrdia
+ui_nh_structure_name_lumberjacks1|Campament de llenyataires
+ui_nh_structure_name_merchant1|Botiga de comerciant
+ui_nh_structure_name_pub1|Taverna
+ui_nh_structure_name_stables1|Estables
+ui_nh_structure_name_townHall1|Casa de la vila temporal
+ui_nh_structure_name_townHall2|Casa de la vila
+ui_nh_structure_name_townHall3|Casa de la vila ampliada

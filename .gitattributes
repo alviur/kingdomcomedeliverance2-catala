@@ -1,0 +1,2 @@
+text/*.csv text eol=lf
+*.pak binary
